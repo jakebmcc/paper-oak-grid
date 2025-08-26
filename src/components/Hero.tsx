@@ -9,7 +9,7 @@ const Hero = () => {
           We build simple software products that fit specific needs.
         </p>
         <p className="text-sm md:text-base font-serif small-caps text-muted-foreground tracking-wider">
-          Built modularly. Combined for proposition.
+          Clear value. Proven models. Focused execution.
         </p>
       </div>
     </section>
