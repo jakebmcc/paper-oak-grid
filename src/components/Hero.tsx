@@ -1,6 +1,6 @@
 const Hero = () => {
   return (
-    <section className="container-suber py-16 md:py-24">
+    <section className="container-suber py-8 md:py-12 lg:py-16">
       <div className="max-w-4xl mx-auto text-center">
         {/* Hero Tree Image */}
         <div className="mb-12 flex justify-center">
