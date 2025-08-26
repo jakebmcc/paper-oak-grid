@@ -95,7 +95,7 @@ const ProductsGrid = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12">
         <ProductColumn title="Live" products={liveProducts} />
         <ProductColumn title="In Development" products={developmentProducts} />
-        <ProductColumn title="Things we tried but they didn't get off the ground" products={archivedProducts} />
+        <ProductColumn title="Didn't work out" products={archivedProducts} />
       </div>
     </section>
   );
