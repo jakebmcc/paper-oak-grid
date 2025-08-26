@@ -14,7 +14,7 @@ const Header = () => {
             <Trees className="w-6 h-6 text-paper" />
           </div>
           <div>
-            <h1 className="text-2xl md:text-3xl font-semibold text-maroon">
+            <h1 className="text-2xl md:text-3xl font-serif font-semibold text-maroon">
               Suber Oak
             </h1>
             <p className="text-sm text-muted-foreground hidden md:block">
