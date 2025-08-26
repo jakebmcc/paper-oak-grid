@@ -8,7 +8,7 @@ const Hero = () => {
         <p className="text-lg md:text-xl text-foreground mb-4 max-w-2xl mx-auto">
           We build simple software products that fit specific needs.
         </p>
-        <p className="text-sm md:text-base small-caps text-muted-foreground tracking-wider">
+        <p className="text-lg md:text-xl text-foreground mb-4 max-w-2xl mx-auto">
           Clear value. Proven models. Focused execution.
         </p>
       </div>
