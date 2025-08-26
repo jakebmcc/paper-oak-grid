@@ -43,7 +43,7 @@ const ProductCard = ({ product }: { product: Product }) => {
   const content = (
     <Card className="border-warm-gray hover:border-maroon transition-colors h-full">
       <CardHeader className="pb-2">
-        <CardTitle className="text-lg font-serif flex items-center gap-2">
+        <CardTitle className="text-lg flex items-center gap-2">
           {product.name}
           {product.url && <ExternalLink className="w-4 h-4" />}
         </CardTitle>
@@ -74,7 +74,7 @@ const ProductCard = ({ product }: { product: Product }) => {
 
 const ProductColumn = ({ title, products }: { title: string; products: Product[] }) => (
   <div className="space-y-4">
-    <h2 className="font-serif small-caps text-lg font-semibold text-maroon mb-3">
+    <h2 className="small-caps text-lg font-semibold text-maroon mb-3">
       {title}
     </h2>
     <div className="space-y-4">
