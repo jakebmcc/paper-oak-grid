@@ -1,4 +1,4 @@
-import { Trees } from "lucide-react";
+
 
 const Header = () => {
   const scrollToSection = (sectionId: string) => {
@@ -10,8 +10,8 @@ const Header = () => {
     <header className="container-suber sticky top-0 bg-background/95 backdrop-blur-sm z-50">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-4">
-          <div className="w-12 h-12 bg-maroon rounded-full flex items-center justify-center">
-            <Trees className="w-6 h-6 text-paper" />
+          <div className="w-12 h-12 flex items-center justify-center">
+            <img src="/lovable-uploads/64e3e115-1032-40d4-aadf-a178f9afa85c.png" alt="Suber Oak Logo" className="w-12 h-12 object-contain" />
           </div>
           <div>
             <h1 className="text-2xl md:text-3xl font-serif font-semibold text-maroon">

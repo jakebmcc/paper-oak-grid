@@ -9,7 +9,7 @@ All colors MUST be HSL.
 @layer base {
   :root {
     /* Suber Oak Brand Colors */
-    --paper: 47 71% 92%; /* #F6EFDA - cream background */
+    --paper: 32 29% 90%; /* #F3EBDD - paper off-white background */
     --maroon: 8 59% 34%; /* #8A2A23 - browny-maroon red */
     --ink: 0 0% 10%; /* #1A1A1A - ink black for body text */
     --warm-gray: 30 15% 68%; /* #B9AFA4 - muted warm grey */
