@@ -2,57 +2,66 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+/* Suber Oak Design System - Paper & Maroon Theme 
 All colors MUST be HSL.
 */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Suber Oak Brand Colors */
+    --paper: 32 29% 90%; /* #F3EBDD - paper off-white background */
+    --maroon: 8 59% 34%; /* #8A2A23 - browny-maroon red */
+    --ink: 0 0% 10%; /* #1A1A1A - ink black for body text */
+    --warm-gray: 30 15% 68%; /* #B9AFA4 - muted warm grey */
+    
+    /* Design System Tokens */
+    --background: var(--paper);
+    --foreground: var(--maroon);
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card: var(--paper);
+    --card-foreground: var(--maroon);
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: var(--paper);
+    --popover-foreground: var(--maroon);
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: var(--maroon);
+    --primary-foreground: var(--paper);
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 30 15% 85%;
+    --secondary-foreground: var(--maroon);
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: var(--warm-gray);
+    --muted-foreground: var(--ink);
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: var(--maroon);
+    --accent-foreground: var(--paper);
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: var(--paper);
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: var(--warm-gray);
+    --input: var(--warm-gray);
+    --ring: var(--maroon);
 
-    --radius: 0.5rem;
+    --radius: 0.875rem; /* 14px - consistent with brief */
 
-    --sidebar-background: 0 0% 98%;
+    /* Layout tokens */
+    --gap: 1.25rem; /* 20px */
+    --container-max: 61.25rem; /* 980px */
 
-    --sidebar-foreground: 240 5.3% 26.1%;
+    /* Typography tokens */
+    --font-serif: "EB Garamond", Garamond, Georgia, serif;
+    --font-sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 
-    --sidebar-primary: 240 5.9% 10%;
-
-    --sidebar-primary-foreground: 0 0% 98%;
-
-    --sidebar-accent: 240 4.8% 95.9%;
-
-    --sidebar-accent-foreground: 240 5.9% 10%;
-
-    --sidebar-border: 220 13% 91%;
-
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    /* Sidebar (keeping for component compatibility) */
+    --sidebar-background: var(--paper);
+    --sidebar-foreground: var(--maroon);
+    --sidebar-primary: var(--maroon);
+    --sidebar-primary-foreground: var(--paper);
+    --sidebar-accent: var(--warm-gray);
+    --sidebar-accent-foreground: var(--maroon);
+    --sidebar-border: var(--warm-gray);
+    --sidebar-ring: var(--maroon);
   }
 
   .dark {
@@ -101,5 +110,35 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  /* Typography Classes */
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-sans {
+    font-family: var(--font-sans);
+  }
+
+  /* Small caps utility */
+  .small-caps {
+    font-variant: small-caps;
+    letter-spacing: 0.02em;
+  }
+
+  /* Layout utilities */
+  .container-suber {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .container-suber {
+      padding: 2rem;
+    }
   }
 }

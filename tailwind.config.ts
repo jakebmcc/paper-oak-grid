@@ -61,7 +61,22 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
-				}
+				},
+				// Suber Oak specific colors
+				paper: 'hsl(var(--paper))',
+				maroon: 'hsl(var(--maroon))',
+				ink: 'hsl(var(--ink))',
+				'warm-gray': 'hsl(var(--warm-gray))'
+			},
+			fontFamily: {
+				'serif': 'var(--font-serif)',
+				'sans': 'var(--font-sans)'
+			},
+			spacing: {
+				'gap': 'var(--gap)'
+			},
+			maxWidth: {
+				'container': 'var(--container-max)'
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
