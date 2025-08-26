@@ -10,16 +10,17 @@ const Header = () => {
     <header className="container-suber sticky top-0 bg-background/95 backdrop-blur-sm z-50">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-4">
-          <div className="w-12 h-12 bg-maroon rounded-full flex items-center justify-center">
-            <Trees className="w-6 h-6 text-paper" />
+          <div className="w-12 h-12 flex items-center justify-center">
+            <img 
+              src="/lovable-uploads/suberoaktree.webp" 
+              alt="Suber Oak Logo" 
+              className="w-full h-full object-contain"
+            />
           </div>
           <div>
             <h1 className="text-2xl md:text-3xl font-serif font-semibold text-maroon">
               Suber Oak
             </h1>
-            <p className="text-sm text-muted-foreground hidden md:block">
-              We build simple software products that fit specific needs.
-            </p>
           </div>
         </div>
         
