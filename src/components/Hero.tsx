@@ -9,6 +9,9 @@ const Hero = () => {
             className="w-48 md:w-64 lg:w-72 mx-auto"
           />
         </div>
+        <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-semibold text-maroon mb-6 tracking-wide">
+          Suber Oak
+        </h1>
         <p className="text-lg md:text-xl text-foreground mb-4 max-w-2xl mx-auto">
           We build simple software products that fit specific needs.
         </p>
