@@ -10,6 +10,12 @@ interface Product {
 
 const products: Product[] = [
   {
+    name: "Status At",
+    description: "Track Status, Deliver Results",
+    url: "https://statusat.com/",
+    status: "live"
+  },
+  {
     name: "Crochet Crafters",
     description: "Start your next crochet masterpiece today!",
     url: "https://crochetcrafters.com/",
