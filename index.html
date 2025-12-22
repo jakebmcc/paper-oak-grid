@@ -29,6 +29,18 @@
 
   <body>
     <div id="root"></div>
+    <script>
+      // Handle SPA redirect from 404.html
+      (function() {
+        const redirectPath = sessionStorage.getItem('redirectPath');
+        if (redirectPath) {
+          sessionStorage.removeItem('redirectPath');
+          if (redirectPath !== '/' && redirectPath !== window.location.pathname) {
+            history.replaceState(null, '', redirectPath);
+          }
+        }
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
