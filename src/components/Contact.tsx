@@ -8,10 +8,10 @@ const Contact = () => {
         <p className="text-lg text-foreground">
           Say hello at{" "}
           <a 
-            href="mailto:hello@suberoak.co"
+            href="mailto:jakemccarthy@gmail.com"
             className="text-maroon hover:underline font-medium"
           >
-            hello@suberoak.co
+            jakemccarthy@gmail.com
           </a>
           .
         </p>
