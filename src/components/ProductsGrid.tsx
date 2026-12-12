@@ -24,7 +24,6 @@ const products: Product[] = [
   {
     name: "PromptRef",
     description: "Reference once. Reuse forever.",
-    url: "https://promptref.com/",
     status: "archived"
   },
   {
