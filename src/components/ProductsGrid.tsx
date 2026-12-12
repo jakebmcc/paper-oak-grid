@@ -31,7 +31,7 @@ const products: Product[] = [
     name: "Schedule.Events",
     description: "Scheduled messages throughout your event.",
     url: "https://schedule.events/",
-    status: "development"
+    status: "live"
   },
   {
     name: "More soon…",
