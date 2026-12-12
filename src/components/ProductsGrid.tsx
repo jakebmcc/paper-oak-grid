@@ -28,7 +28,7 @@ const products: Product[] = [
   },
   {
     name: "Schedule.Events",
-    description: "Scheduled messages throughout your event.",
+    description: "Your classes on one page, bookable in 2 taps.",
     url: "https://schedule.events/",
     status: "live"
   },
