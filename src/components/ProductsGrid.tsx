@@ -25,7 +25,7 @@ const products: Product[] = [
     name: "PromptRef",
     description: "Reference once. Reuse forever.",
     url: "https://promptref.com/",
-    status: "development"
+    status: "archived"
   },
   {
     name: "Schedule.Events",
